@@ -1,4 +1,4 @@
-﻿# WishBoard · 许愿板
+# WishBoard · 许愿板
 
 > 一句中文需求 → 可编辑的嘉立创EDA 工程 → 网表/BOM → 逐引脚复验 → 需求变更时做**增量改版**且锁定项不动。
 
@@ -82,6 +82,8 @@ python -m wishboard verify --ir runs/demo/ir.json --netlist runs/demo/netlist.js
 | 未用引脚 | `sch_SourcePin.setNoConnect` |
 | 屏障 | `sch_SourceDocument.waitForPersistReady`（落盘）、`sch_Document.waitForAllDocsConsistent`（读模型） |
 | 网表 | `sch_Netlist.getNetlist`（需先 `openDocument` + `activateDocument`） |
+| PCB 导入 | `pcb_Document.importChanges(原理图 uuid, force)` → 器件与网络落到 PCB（实测 27 器件 / 19 网络） |
+| PCB 布局 | `pcb_Document.startAutoLayout` + `getAutoJobStatus` 轮询 → 作业完成后 `save` |
 
 命令与 API 一律运行时发现（`--help`、`doc api`、`doc format`），不依赖记忆中的签名；每次调用先判 `ok`，`invoke` 之后还判业务 `value`。
 
@@ -108,7 +110,7 @@ python -m wishboard verify --ir runs/demo/ir.json --netlist runs/demo/netlist.js
 
 ## 6. 现有限制（如实说明）
 
-- **PCB 尚未自动生成**：当前交付到"可编辑原理图 + 网表 + BOM + 复验"。PCB 源数据 API 在 v4.1.123 仍标记 alpha（`PCB_SourcePrimitiveComponent` 无公开方法签名），自动布局/布线是下一步计划，不在本次已实现范围内。
+- **PCB 只打通到「导入 + 自动布局」**：`pcb_Document.importChanges` 已把 27 个器件、19 个网络导入 PCB（含飞线），`startAutoLayout` 作业完成并保存，见 `docs/images/pcb-import.png` 与 `runs/case2/pcb.json`。**自动布线未打通**：布线引擎要求板框闭合就绪，画布侧创建板框的入参仍在试，因此本次不声称"已生成可制板 PCB"。
 - **功能块库覆盖有限**：已覆盖 Type-C 受电、TP4056 充电、1S 电池接口、电源开关、555 无稳态、LED 支路、复位按键；MCU 方案、LDO、运放等尚未建块，解析到未覆盖需求会进入"待确认"而不是硬猜。
 - **库型号依赖编辑器内置系统库**：型号能否命中取决于本机库版本；`catalog/library.cache.json` 是实测缓存，换机器需 `library sync` 刷新。
 - **图面美观度一般**：器件按网格排布、以网络名连接，可读但不如人手画的布局紧凑。

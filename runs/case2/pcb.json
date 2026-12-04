@@ -1,0 +1,28 @@
+{
+  "opened": {
+    "projectId": "e776dfbaf07b23456bfb8c013a7ae3fdfe14340118d7cc7b4fe96989bf0c5f3a",
+    "pcbUuid": "ae4b77e2ebb40eba",
+    "pcbName": "PCB1",
+    "componentsBefore": 0,
+    "componentsAfter": 27,
+    "imported": true,
+    "nets": 19
+  },
+  "layout": {
+    "jobId": "autoroute-1",
+    "state": "completed",
+    "progress": 100,
+    "waitedFor": "layout"
+  },
+  "routing": {},
+  "stats": {
+    "components": 27,
+    "traces": 0,
+    "vias": 0,
+    "ratlines": null
+  },
+  "notes": [
+    "导入变更：True，器件 0 → 27",
+    "自动布线未启动：{\"error\": \"invoke 失败：{\\\"code\\\": \\\"EXECUTION_ERROR\\\", \\\"message\\\": \\\"Error: 自动布线作业启动失败（引擎拒绝或画布未就绪，详见 PCB 画布控制台）\\\", \\\"cause\\\": {\\\"name\\\": \\\"Error\\\"}}\"}"
+  ]
+}

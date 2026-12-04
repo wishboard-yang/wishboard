@@ -1,4 +1,4 @@
-﻿# 目标验收表
+# 目标验收表
 
 项目：**许愿板 WishBoard —— 许愿式硬件开发 Agent**
 参赛话题：`#嘉立创EDA AI生态热身赛`｜赛道：AI Agent 赛道
@@ -32,7 +32,7 @@
 
 | 项 | 现状 | 原因 |
 | --- | --- | --- |
-| PCB 自动生成与布线 | 未实现 | v4.1.123 中 `PCB_SourcePrimitiveComponent` 等 PCB 源数据 API 仍为 alpha，无公开方法签名；下一步计划走 PCB 画布 API + `PCB_Document.autoRouting` |
+| PCB 自动布线 | 部分达成：导入 + 自动布局已通，布线未通 | `importChanges` 导入 27 器件 / 19 网络成功；`startAutoLayout` 作业 completed 并已保存（`runs/case2/pcb.json`）；`startAutoRouting` 被引擎拒绝（提示画布未就绪，实测 `hasOutline=false`，缺闭合板框） |
 | MCU / LDO / 运放等功能块 | 未实现 | 功能块库仅覆盖本次案例所需电路；解析到未覆盖需求会进入"待确认" |
 | 图面美观度 | 一般 | 网格排布 + 网络名连接，可读但不紧凑 |
 | macOS / Linux | 未验证 | 仅在 Windows 实测 |
