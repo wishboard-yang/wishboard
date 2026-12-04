@@ -4,6 +4,8 @@
 
 参赛话题：`#嘉立创EDA AI生态热身赛`｜赛道：**AI Agent 赛道**（独立 Agent + Agent Skill + Workflow）
 
+仓库：https://github.com/wishboard-yang/wishboard ｜ 演示视频：`docs/video/wishboard-demo.mp4`（3 分 15 秒，带中文解说）
+
 ![案例一：一句话生成的 Type-C 充电 555 呼吸灯板](docs/images/case1-schematic.png)
 
 ## 1. 解决什么问题

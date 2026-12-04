@@ -17,7 +17,7 @@
 | 5 | 约束锁 + 增量改版 | 需求变更后只改受影响部分；锁定项零变更；给出 BOM diff | 追加"加按键 + LED 改 3 颗"：新增 6 器件、删除 0、仅替换 1 条导线（U2 RESET）、锁定项（J1/BT1/U1/成本/电压）零变更；BOM +¥0.142 | `runs/case2/patch_plan.json`、`runs/case2/bom_diff.json`、`runs/case2/report.md` | ✅ 达成 |
 | 6 | 异常处理 | 缺货能替代；不可行要求必须显式失败且不破坏工程 | 3a：TP4056 缺货 → 自动选同封装替代 `TP4056_C17702041`，工程复验 5/5；3b：要求不存在的 `LED-SOT23-3` → 明确报错，工程目录哈希 `97c6e756…` 前后一致 | `runs/case3/report.json` | ✅ 达成 |
 | 7 | 至少 3 个可运行测试案例 | 一条命令可跑，且给出预期结果 | `tools/run_cases.py` 依次跑通 case1/2/3，全部 PASS | `tools/run_cases.py` | ✅ 达成 |
-| 8 | 开发记录真实连续 | 仓库保留真实 commit 记录 | 本地已按 7 个开发阶段分次提交（git log 可查）；待推送到 GitHub | `git log` | ⏳ 待推送 |
+| 8 | 开发记录真实连续 | 仓库保留真实 commit 记录 | 已推送 https://github.com/wishboard-yang/wishboard（Public），按开发阶段分多次提交 | 仓库 commit log | ✅ 达成 |
 | 9 | 多模型兼容性实测 | 同一作品 + 同一任务在不同厂商模型上实测并附记录 | 适配层自测 **4/4 通过**（正常返回/非法取值回退/非 JSON 回退/缺参报错）；厂商实测需 API Key，当前未配置 | `tools/llm_selftest.py`、`docs/多模型验证记录.md` | ⏳ 待厂商实测 |
 | 10 | 项目演示视频 | 展示真实输入、操作过程、可核验结果与异常处理 | 脚本已写好，录制待完成 | `docs/演示视频脚本.md` | ⏳ 待录制 |
 
