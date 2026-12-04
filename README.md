@@ -116,7 +116,7 @@ python -m wishboard verify --ir runs/demo/ir.json --netlist runs/demo/netlist.js
 - **功能块库覆盖有限**：已覆盖 Type-C 受电、TP4056 充电、1S 电池接口、电源开关、555 无稳态、LED 支路、复位按键；MCU 方案、LDO、运放等尚未建块，解析到未覆盖需求会进入"待确认"而不是硬猜。
 - **库型号依赖编辑器内置系统库**：型号能否命中取决于本机库版本；`catalog/library.cache.json` 是实测缓存，换机器需 `library sync` 刷新。
 - **图面美观度一般**：器件按网格排布、以网络名连接，可读但不如人手画的布局紧凑。
-- **多模型实测待补**：适配层（OpenAI 兼容）自测 4/4 通过（`tools/llm_selftest.py`），厂商实测需填入 API Key 后跑 `python tools/model_matrix.py`，见 `docs/多模型验证记录.md`。
+- **多模型实测**：DeepSeek 已实测通过（同一任务解析字段全部命中；请求 `deepseek-chat`、服务端返回 `deepseek-flash`），记录见 `docs/多模型验证记录.md`；其余 9 家未配置 Key，如实标为"未实测"。适配层用本地桩自测 4/4（`tools/llm_selftest.py`）。
 
 ## 7. 目录结构
 

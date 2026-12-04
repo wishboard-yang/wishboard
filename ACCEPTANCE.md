@@ -18,7 +18,7 @@
 | 6 | 异常处理 | 缺货能替代；不可行要求必须显式失败且不破坏工程 | 3a：TP4056 缺货 → 自动选同封装替代 `TP4056_C17702041`，工程复验 5/5；3b：要求不存在的 `LED-SOT23-3` → 明确报错，工程目录哈希 `97c6e756…` 前后一致 | `runs/case3/report.json` | ✅ 达成 |
 | 7 | 至少 3 个可运行测试案例 | 一条命令可跑，且给出预期结果 | `tools/run_cases.py` 依次跑通 case1/2/3，全部 PASS | `tools/run_cases.py` | ✅ 达成 |
 | 8 | 开发记录真实连续 | 仓库保留真实 commit 记录 | 已推送 https://github.com/wishboard-yang/wishboard（Public），按开发阶段分多次提交 | 仓库 commit log | ✅ 达成 |
-| 9 | 多模型兼容性实测 | 同一作品 + 同一任务在不同厂商模型上实测并附记录 | 适配层自测 **4/4 通过**；DeepSeek 凭据已连通（HTTP 402 鉴权通过、账户无余额），充值即复测；尚未取得"通过" | `tools/llm_selftest.py`、`docs/多模型验证记录.md` | ⏳ 待充值后复测 |
+| 9 | 多模型兼容性实测 | 同一作品 + 同一任务在不同厂商模型上实测并附记录 | **DeepSeek 实测通过**：同一任务解析字段全部命中（请求 `deepseek-chat`，服务端返回 `deepseek-flash`）；适配层自测 4/4；其余 9 家未配置 Key，如实记为"未实测" | `docs/多模型验证记录.md`、`runs/model_matrix.json`、`tools/llm_selftest.py` | ✅ 达成（1 家） |
 | 10 | 项目演示视频 | 展示真实输入、操作过程、可核验结果与异常处理 | 脚本已写好，录制待完成 | `docs/演示视频脚本.md` | ⏳ 待录制 |
 
 ## 二、复验机制（为什么结论可信）

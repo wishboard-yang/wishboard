@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, ".")
 from wishboard.llm import ModelError, call_model, providers
-from wishboard.spec import Spec, parse_rules
+from wishboard.spec import Spec, parse_llm, parse_rules
 
 TASK = "做一块锂电池供电的 555 呼吸灯板，要能 Type-C 充电。"
 EXPECT = {
@@ -53,14 +53,21 @@ def main() -> int:
 
     for name, preset in selected.items():
         vendor = preset.get("vendor", name)
+        per_vendor = os.environ.get("WISHBOARD_KEY_" + name.split("-")[0].upper())
+        if not per_vendor and not os.environ.get("WISHBOARD_MODEL_KEY"):
+            rows.append({"vendor": vendor, "model": preset.get("model"), "status": "未实测",
+                         "detail": "未配置该厂商 API Key"})
+            continue
         try:
-            parsed = call_model(name, TASK)
-            spec = parse_rules(TASK)
-            for k, v in parsed.items():
-                setattr(spec, k, v)
+            parsed = call_model(name, TASK, key=per_vendor)
+            spec = parse_llm(TASK, lambda w, _k=per_vendor: call_model(name, w, key=_k))
             ok, problems = judge(spec)
+            if spec.parsed_by != "llm":
+                ok = False
+                problems.append("模型结果未通过校验，已回退规则解析：" + "；".join(spec.trace[-1:]))
             rows.append({"vendor": vendor, "model": preset.get("model"), "status": "通过" if ok else "未通过",
-                         "detail": "；".join(problems) if problems else "字段全部命中"})
+                         "detail": "；".join(problems) if problems else "字段全部命中",
+                         "parsed": parsed, "by": spec.parsed_by})
         except ModelError as exc:
             msg = str(exc)
             if "402" in msg or "Insufficient Balance" in msg:
@@ -81,12 +88,26 @@ def main() -> int:
     for r in rows:
         lines.append(f"| {r['vendor']} | `{r['model']}` | {r['status']} | {r['detail']} |")
     passed = sum(1 for r in rows if r["status"] == "通过")
+    evidence = [r for r in rows if r.get("parsed")]
+    if evidence:
+        lines += ["", "## 实测明细（模型原始解析结果）", "", "| 厂商 | 模型 | 解析来源 | 模型返回字段 |", "| --- | --- | --- | --- |"]
+        for r in evidence:
+            lines.append(f"| {r['vendor']} | `{r['model']}` | {r.get('by','')} | `{json.dumps(r['parsed'], ensure_ascii=False)}` |")
     lines += ["", f"通过厂商数：**{passed}** / {len(rows)}", "",
               "## 复现命令", "", "```powershell",
               "$env:WISHBOARD_MODEL_KEY = \"<各厂商 API Key>\"",
               "python tools/model_matrix.py", "```", "",
               "> 未配置 Key 的厂商显示“未实测”属于如实记录，不是通过。"]
     Path(args.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
+    import datetime, json as _json
+    sidecar = Path("runs/model_matrix.json")
+    sidecar.parent.mkdir(parents=True, exist_ok=True)
+    sidecar.write_text(_json.dumps({
+        "task": TASK, "expect": EXPECT,
+        "ranAt": datetime.datetime.now().isoformat(timespec="seconds"),
+        "rows": rows, "passed": passed, "total": len(rows),
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"明细已写入 {sidecar}")
     print("\n".join(lines))
     return 0
 

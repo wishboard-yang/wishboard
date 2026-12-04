@@ -1,0 +1,83 @@
+{
+  "task": "做一块锂电池供电的 555 呼吸灯板，要能 Type-C 充电。",
+  "expect": {
+    "controller": "555",
+    "function": "breathing_led",
+    "charging": true,
+    "power_source": "li_ion_1s",
+    "led_count": 1
+  },
+  "ranAt": "2026-12-05T00:03:05",
+  "rows": [
+    {
+      "vendor": "DeepSeek",
+      "model": "deepseek-chat",
+      "status": "通过",
+      "detail": "字段全部命中",
+      "parsed": {
+        "controller": "555",
+        "function": "breathing_led",
+        "input_connector": "usb_c",
+        "power_source": "li_ion_1s",
+        "charging": true
+      },
+      "by": "llm"
+    },
+    {
+      "vendor": "阿里通义千问",
+      "model": "qwen-plus",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "智谱GLM",
+      "model": "glm-4-plus",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "月之暗面Kimi",
+      "model": "moonshot-v1-8k",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "字节豆包",
+      "model": "doubao-pro-32k",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "腾讯混元",
+      "model": "hunyuan-turbo",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "MiniMax",
+      "model": "abab6.5s-chat",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "OpenAI",
+      "model": "gpt-4o-mini",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "Anthropic",
+      "model": "claude-3-5-sonnet",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    },
+    {
+      "vendor": "Google",
+      "model": "gemini-1.5-pro",
+      "status": "未实测",
+      "detail": "未配置该厂商 API Key"
+    }
+  ],
+  "passed": 1,
+  "total": 10
+}
