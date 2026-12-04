@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+  "updatedAt": "2026-12-04T21:54:10+0800",
+  "devices": {
+    "0603B103K500NT": {
+      "mpn": "0603B103K500NT",
+      "name": "0603B103K500NT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "lcsc": "C57112",
+      "supplier": "LCSC"
+    },
+    "0603B104K500NT": {
+      "mpn": "0603B104K500NT",
+      "name": "0603B104K500NT",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0603",
+      "lcsc": "C30926",
+      "supplier": "LCSC"
+    },
+    "0603WAF1001T5E": {
+      "mpn": "0603WAF1001T5E",
+      "name": "0603WAF1001T5E",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "lcsc": "C21190",
+      "supplier": "LCSC"
+    },
+    "0603WAF1002T5E": {
+      "mpn": "0603WAF1002T5E",
+      "name": "0603WAF1002T5E",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "lcsc": "C25804",
+      "supplier": "LCSC"
+    },
+    "0603WAF1003T5E": {
+      "mpn": "0603WAF1003T5E",
+      "name": "0603WAF1003T5E",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "lcsc": "C25803",
+      "supplier": "LCSC"
+    },
+    "0603WAF1201T5E": {
+      "mpn": "0603WAF1201T5E",
+      "name": "0603WAF1201T5E",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "lcsc": "C22765",
+      "supplier": "LCSC"
+    },
+    "0603WAF5101T5E": {
+      "mpn": "0603WAF5101T5E",
+      "name": "0603WAF5101T5E",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "R0603",
+      "lcsc": "C23186",
+      "supplier": "LCSC"
+    },
+    "CL21A106KAYNNNE": {
+      "mpn": "CL21A106KAYNNNE",
+      "name": "CL21A106KAYNNNE",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "C0805",
+      "lcsc": "C2980800",
+      "supplier": "LCSC"
+    },
+    "KT-0603B": {
+      "mpn": "KT-0603B",
+      "name": "KT-0603B",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "LED0603-RD",
+      "lcsc": "C2288",
+      "supplier": "LCSC"
+    },
+    "KT-0603G": {
+      "mpn": "KT-0603G",
+      "name": "KT-0603G",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "LED0603-RD",
+      "lcsc": "C12624",
+      "supplier": "LCSC"
+    },
+    "KT-0603R": {
+      "mpn": "KT-0603R",
+      "name": "KT-0603R",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "LED-SMD_L1.6-W0.8-R-RD",
+      "lcsc": "C2286",
+      "supplier": "LCSC"
+    },
+    "NE555PE4": {
+      "mpn": "NE555PE4",
+      "name": "NE555PE4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL-1",
+      "lcsc": "C2859604",
+      "supplier": "LCSC"
+    },
+    "PH2.0-2P": {
+      "mpn": "PH2.0-2P",
+      "name": "PH2.0-2P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "CONN-TH_2P-P2.00_BOSSIE_BX-PH2.0-2PZZ",
+      "lcsc": "C9900095162",
+      "supplier": "LCSC"
+    },
+    "SS12D00G2": {
+      "mpn": "SS12D00G2",
+      "name": "SS12D00G2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SW-TH_SS12D00G2",
+      "lcsc": "C50377146",
+      "supplier": "LCSC"
+    },
+    "TP4056": {
+      "mpn": "TP4056",
+      "name": "TP4056",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+      "lcsc": "C9900002169",
+      "supplier": "LCSC"
+    },
+    "TP4056_C17702041": {
+      "mpn": "TP4056_C17702041",
+      "name": "TP4056_C17702041",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1",
+      "lcsc": "C17702041",
+      "supplier": "LCSC"
+    },
+    "TS-1187A-B-E-B": {
+      "mpn": "TS-1187A-B-E-B",
+      "name": "TS-1187A-B-E-B",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "SW-SMD_TS-1187A-B-E-B",
+      "lcsc": "C2885180",
+      "supplier": "LCSC"
+    },
+    "USB3.1TYPE-C16P": {
+      "mpn": "USB3.1TYPE-C16P",
+      "name": "USB3.1TYPE-C16P",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint": "USB-C-SMD_TYPE-C-16PIN",
+      "lcsc": "C9900012665",
+      "supplier": "LCSC"
+    }
+  }
+}
