@@ -1,0 +1,16 @@
+{
+  "schema": "wishboard.providers/1",
+  "note": "OpenAI 兼容接口预设。填好 baseUrl 与 model 后，设置 WISHBOARD_MODEL_KEY 即可用同一任务做多模型兼容性实测。",
+  "providers": {
+    "deepseek-chat": { "vendor": "DeepSeek", "baseUrl": "https://api.deepseek.com", "model": "deepseek-chat" },
+    "qwen-plus": { "vendor": "阿里通义千问", "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode", "model": "qwen-plus" },
+    "glm-4-plus": { "vendor": "智谱GLM", "baseUrl": "https://open.bigmodel.cn/api/paas/v4", "model": "glm-4-plus" },
+    "moonshot-v1-8k": { "vendor": "月之暗面Kimi", "baseUrl": "https://api.moonshot.cn/api/v3", "model": "moonshot-v1-8k" },
+    "doubao-pro-32k": { "vendor": "字节豆包", "baseUrl": "https://ark.cn-beijing.volces.com/api/v3", "model": "doubao-pro-32k" },
+    "hunyuan-turbo": { "vendor": "腾讯混元", "baseUrl": "https://api.hunyuan.cloud.tencent.com/v1", "model": "hunyuan-turbo" },
+    "abab6.5s-chat": { "vendor": "MiniMax", "baseUrl": "https://api.minimax.chat/v1", "model": "abab6.5s-chat" },
+    "gpt-4o-mini": { "vendor": "OpenAI", "baseUrl": "https://api.openai.com", "model": "gpt-4o-mini" },
+    "claude-3-5-sonnet": { "vendor": "Anthropic", "baseUrl": "https://api.anthropic.com/v1", "model": "claude-3-5-sonnet" },
+    "gemini-1.5-pro": { "vendor": "Google", "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai", "model": "gemini-1.5-pro" }
+  }
+}
