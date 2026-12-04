@@ -1,0 +1,32 @@
+{
+  "schema": "wishboard.ir/1",
+  "note": "电路中立中间表示（IR）。与具体 EDA 工具无关，用于生成、增量改版、复验与 diff。",
+  "example": {
+    "schema": "wishboard.ir/1",
+    "slug": "555_breathing_led",
+    "title": "Type-C 充电 + 锂电供电 555 呼吸灯板",
+    "rev": "A",
+    "nets": {
+      "VBUS": { "kind": "power", "label": "VBUS" },
+      "GND": { "kind": "ground", "label": "GND" }
+    },
+    "components": [
+      {
+        "ref": "U2",
+        "role": "timer",
+        "part": "NE555P",
+        "value": "NE555",
+        "package": "DIP-8",
+        "lcsc": "C46749",
+        "locked": false,
+        "pins": { "GND": "GND", "TRIG": "N_TRIG", "OUT": "N_OUT" }
+      }
+    ],
+    "constraints": [
+      { "id": "c_cost", "kind": "bom_cost_max_cny", "value": 12.0 },
+      { "id": "c_power", "kind": "input_voltage", "value": 5.0 }
+    ],
+    "locks": ["U1", "J1", "c_cost"],
+    "provenance": { "wish": "...", "spec_sha": "...", "created_at": "..." }
+  }
+}
