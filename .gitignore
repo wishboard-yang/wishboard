@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本机临时文件
+tmp/
+*.log
+*.tmp
+
+# 浏览器自动化用的独立 profile（含登录态，绝不入库）
+.edge-profile/
+
+# 编辑器运行时目录（工程本体在 LCEDA-Pro/projects，只把快照复制进 runs/）
+lceda-data/
+lceda-cache/
+
+# 依赖与工具（体积大、可重装）
+vendor/
+tools/lceda-pro/
+tools/__pycache__/
