@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "3a 缺货自动替代",
+      "ok": true,
+      "detail": "U1 = TP4056-ESOP8-ALT；替代说明 ['U1: TP4056 缺货 → 替代 TP4056_C17702041（ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP-1，封装相同，可直接替换）']"
+    },
+    {
+      "name": "3a 替代料工程复验",
+      "ok": true,
+      "detail": "5/5 项通过，¥2.608"
+    },
+    {
+      "name": "3b 不可行封装被拒绝",
+      "ok": true,
+      "detail": "KeyError: '目录中没有器件 LED-SOT23-3'"
+    },
+    {
+      "name": "3b 原工程零改动",
+      "ok": true,
+      "detail": "hash eb6fcfcab956 -> eb6fcfcab956"
+    }
+  ],
+  "project": "C:\\Users\\LENOVO\\Documents\\LCEDA-Pro\\projects\\wishboard-555-breathing-led-charger-led1-fault\\wishboard-555-breathing-led-charger-led1-fault.eprj3",
+  "cost": 2.608
+}

@@ -1,0 +1,35 @@
+{
+  "added": [
+    "D4",
+    "D5",
+    "R10",
+    "R11",
+    "R9",
+    "SW2"
+  ],
+  "removed": [],
+  "pinChanges": [
+    {
+      "ref": "U2",
+      "changes": {
+        "pins": {
+          "RESET": {
+            "old": "V_SW",
+            "new": "N_RESET"
+          }
+        }
+      }
+    }
+  ],
+  "counts": {
+    "removeWires": 1,
+    "removeComponents": 0,
+    "addComponents": 6,
+    "addWires": 1,
+    "noconnects": 0
+  },
+  "violations": [],
+  "notes": [
+    "U2.RESET(4): V_SW → N_RESET"
+  ]
+}

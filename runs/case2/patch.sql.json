@@ -1,0 +1,292 @@
+{
+  "ok": true,
+  "errors": [],
+  "placed": {
+    "D4": {
+      "primitiveId": "4f9454e867ad648b",
+      "pins": [
+        {
+          "pinId": "4f9454e867ad648b-e5",
+          "pinNumber": "1",
+          "pinName": "K",
+          "x": 2280,
+          "y": 475,
+          "side": "left",
+          "length": 15,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2284.5,
+            "minY": 467.5,
+            "maxX": 2305.5,
+            "maxY": 493.5
+          }
+        },
+        {
+          "pinId": "4f9454e867ad648b-e11",
+          "pinNumber": "2",
+          "pinName": "A",
+          "x": 2320,
+          "y": 475,
+          "side": "right",
+          "length": 15,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2284.5,
+            "minY": 467.5,
+            "maxX": 2305.5,
+            "maxY": 493.5
+          }
+        }
+      ]
+    },
+    "D5": {
+      "primitiveId": "dcd52da0e17a8c11",
+      "pins": [
+        {
+          "pinId": "dcd52da0e17a8c11-e5",
+          "pinNumber": "1",
+          "pinName": "K",
+          "x": 2280,
+          "y": 325,
+          "side": "left",
+          "length": 15,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2284.5,
+            "minY": 317.5,
+            "maxX": 2305.5,
+            "maxY": 343.5
+          }
+        },
+        {
+          "pinId": "dcd52da0e17a8c11-e11",
+          "pinNumber": "2",
+          "pinName": "A",
+          "x": 2320,
+          "y": 325,
+          "side": "right",
+          "length": 15,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2284.5,
+            "minY": 317.5,
+            "maxX": 2305.5,
+            "maxY": 343.5
+          }
+        }
+      ]
+    },
+    "R10": {
+      "primitiveId": "078d2e9edb07ef90",
+      "pins": [
+        {
+          "pinId": "078d2e9edb07ef90-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 2320,
+          "y": 180,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": 176,
+            "maxX": 2310,
+            "maxY": 184
+          }
+        },
+        {
+          "pinId": "078d2e9edb07ef90-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 2280,
+          "y": 180,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": 176,
+            "maxX": 2310,
+            "maxY": 184
+          }
+        }
+      ]
+    },
+    "R11": {
+      "primitiveId": "7cb3754eeedb5965",
+      "pins": [
+        {
+          "pinId": "7cb3754eeedb5965-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 2320,
+          "y": 30,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": 26,
+            "maxX": 2310,
+            "maxY": 34
+          }
+        },
+        {
+          "pinId": "7cb3754eeedb5965-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 2280,
+          "y": 30,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": 26,
+            "maxX": 2310,
+            "maxY": 34
+          }
+        }
+      ]
+    },
+    "R9": {
+      "primitiveId": "4a36450fe9e6451f",
+      "pins": [
+        {
+          "pinId": "4a36450fe9e6451f-e3",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 2320,
+          "y": -120,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": -124,
+            "maxX": 2310,
+            "maxY": -116
+          }
+        },
+        {
+          "pinId": "4a36450fe9e6451f-e7",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 2280,
+          "y": -120,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 2290,
+            "minY": -124,
+            "maxX": 2310,
+            "maxY": -116
+          }
+        }
+      ]
+    },
+    "SW2": {
+      "primitiveId": "8d8e74482749c286",
+      "pins": [
+        {
+          "pinId": "8d8e74482749c286-e3",
+          "pinNumber": "3",
+          "pinName": "C",
+          "x": 2280,
+          "y": -280,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2289.5,
+            "minY": -290.5,
+            "maxX": 2310.5,
+            "maxY": -259.5
+          }
+        },
+        {
+          "pinId": "8d8e74482749c286-e7",
+          "pinNumber": "4",
+          "pinName": "D",
+          "x": 2320,
+          "y": -280,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2289.5,
+            "minY": -290.5,
+            "maxX": 2310.5,
+            "maxY": -259.5
+          }
+        },
+        {
+          "pinId": "8d8e74482749c286-e11",
+          "pinNumber": "1",
+          "pinName": "A",
+          "x": 2280,
+          "y": -250,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2289.5,
+            "minY": -290.5,
+            "maxX": 2310.5,
+            "maxY": -259.5
+          }
+        },
+        {
+          "pinId": "8d8e74482749c286-e15",
+          "pinNumber": "2",
+          "pinName": "B",
+          "x": 2320,
+          "y": -250,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 2289.5,
+            "minY": -290.5,
+            "maxX": 2310.5,
+            "maxY": -259.5
+          }
+        }
+      ]
+    }
+  },
+  "wireIds": [
+    "39770ae5d8508ee0",
+    "e43002008fa7b347",
+    "5bc7763af18eeb8f",
+    "445d2a1e2f3fa2ea",
+    "3ef9b92bd6c0bf66",
+    "ae3d5e7ba1f09613",
+    "8fb3d87e237c3501",
+    "9da8c660e961a6c0",
+    "505641e58a6a6874",
+    "f1f94d2daeafafce",
+    "7bf481d14f70808a",
+    "b02078d596594e3e",
+    "906641d4b6dd7d18"
+  ],
+  "counts": {
+    "removedWires": 1,
+    "removedComps": 0,
+    "addedComps": 6,
+    "addedWires": 1,
+    "noconnects": 0
+  },
+  "persisted": {
+    "waitedMs": 1301,
+    "pendingDocs": []
+  },
+  "consistent": {
+    "ok": true,
+    "timeout": false,
+    "startTime": 1796393249408,
+    "endTime": 1796393249566
+  }
+}

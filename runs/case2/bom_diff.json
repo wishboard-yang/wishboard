@@ -1,0 +1,14 @@
+{
+  "added": [
+    "D4",
+    "D5",
+    "R10",
+    "R11",
+    "R9",
+    "SW2"
+  ],
+  "removed": [],
+  "changed": [],
+  "cost_before": 2.588,
+  "cost_after": 2.73
+}

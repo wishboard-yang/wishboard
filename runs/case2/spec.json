@@ -1,0 +1,27 @@
+{
+  "wish": "做一块锂电池供电的 555 呼吸灯板，要能 Type-C 充电。再加一个按键，LED 改成 3 颗。",
+  "schema": "wishboard.spec/1",
+  "controller": "555",
+  "function": "breathing_led",
+  "led_count": 3,
+  "led_color": "blue",
+  "input_connector": "usb_c",
+  "input_voltage": 5.0,
+  "power_source": "li_ion_1s",
+  "charging": true,
+  "power_switch": true,
+  "reset_button": true,
+  "target_freq_hz": 0.7,
+  "cost_max_cny": 15.0,
+  "parsed_by": "rules",
+  "open_questions": [],
+  "trace": [
+    "命中关键词『呼吸』→ 灯效 breathing_led",
+    "命中关键词『555』→ 控制器 NE555 无稳态振荡",
+    "命中『Type-C』→ 输入口 USB-C",
+    "命中『充电』→ 需要 TP4056 单节锂电充电",
+    "命中『锂电池』→ 1S 锂电供电",
+    "命中『按键』→ 增加轻触按键（复位暂停）",
+    "命中数量『led 改成 3 颗』→ LED 3 路"
+  ]
+}

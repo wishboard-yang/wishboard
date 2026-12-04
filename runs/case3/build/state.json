@@ -1,0 +1,180 @@
+{
+  "projectPath": "C:\\Users\\LENOVO\\Documents\\LCEDA-Pro\\projects\\wishboard-555-breathing-led-charger-led1-fault\\wishboard-555-breathing-led-charger-led1-fault.eprj3",
+  "identity": {
+    "projectId": "71ba6168da3f1ae6796d7dc951b4070e13c5c61267db2b9e610bec50d27ef904",
+    "schematicName": "Schematic1",
+    "pageName": "P1"
+  },
+  "generatedAt": "2026-12-04T22:10:07+0800",
+  "components": {
+    "J1": {
+      "primitiveId": "4d216d120d4ef1be",
+      "wires": {
+        "VBUS.A4B9": "26cc1c135553db5b",
+        "VBUS.B4A9": "64586b07ad33ae8f",
+        "GND.A1B12": "017d0b066c51374c",
+        "GND.B1A12": "570076e6544b354a",
+        "CC1.A5": "a9e3f5ccd39cad0e",
+        "CC2.B5": "07082cb9c8e7045d",
+        "EP.11": "01862fdb6926496f",
+        "EP.10": "dab734901d8652cb",
+        "EP.9": "c4bd9d4cfddc6152",
+        "EP.8": "e9fcb065f94d10eb"
+      }
+    },
+    "R1": {
+      "primitiveId": "154113bf8488a40d",
+      "wires": {
+        "P1.1": "1f8572bc3cab78dd",
+        "P2.2": "1152b06673463df4"
+      }
+    },
+    "R2": {
+      "primitiveId": "67638c515303601f",
+      "wires": {
+        "P1.1": "9ee4b82a5fac234e",
+        "P2.2": "2c89bc9af0dfcba0"
+      }
+    },
+    "U1": {
+      "primitiveId": "62a412889433187c",
+      "wires": {
+        "TEMP.1": "b6b5981a08f0eae2",
+        "PROG.2": "f98abbd7a90c3b04",
+        "GND.3": "010756171080b1c4",
+        "VCC.4": "4add7c2fd001fefb",
+        "BAT.5": "b885f34b9ead0c05",
+        "STDBY.6": "0c91f9d612d0df9c",
+        "CHRG.7": "ac9edf1e1911f6d4",
+        "CE.8": "0f820e1fc331508a",
+        "EP.9": "bbb6ef85adb74f4d"
+      }
+    },
+    "R3": {
+      "primitiveId": "c5e6979ab7f145d0",
+      "wires": {
+        "P1.1": "0e5cb59c5211e305",
+        "P2.2": "d814da16d70ec425"
+      }
+    },
+    "C1": {
+      "primitiveId": "7140bc155c81199a",
+      "wires": {
+        "P1.1": "4c3db1ad3aaa4dd6",
+        "P2.2": "de1a5248d8339e52"
+      }
+    },
+    "C2": {
+      "primitiveId": "84f96456224774ac",
+      "wires": {
+        "P1.1": "b3cd25b48f9a3f95",
+        "P2.2": "1e175ad47bdac546"
+      }
+    },
+    "R4": {
+      "primitiveId": "0bde6f888ca6c7d6",
+      "wires": {
+        "P1.1": "313c2e3a87d0f5dc",
+        "P2.2": "ae5e67ff12bfa628"
+      }
+    },
+    "D1": {
+      "primitiveId": "a692587165866a15",
+      "wires": {
+        "A.1": "d1647f343649664b",
+        "K.2": "407dc06e37323e2b"
+      }
+    },
+    "R5": {
+      "primitiveId": "c9526c3b0b820019",
+      "wires": {
+        "P1.1": "5a8385d719e3cff4",
+        "P2.2": "bee9de353b10f4da"
+      }
+    },
+    "D2": {
+      "primitiveId": "88091829c5efa382",
+      "wires": {
+        "A.2": "abe85cc53903c41f",
+        "K.1": "8b23dbae3aed4b9a"
+      }
+    },
+    "BT1": {
+      "primitiveId": "65a36ad4668a87eb",
+      "wires": {
+        "P1.1": "de3e381777ac07cc",
+        "P2.2": "b3fd0727cd7fd189"
+      }
+    },
+    "SW1": {
+      "primitiveId": "f967529d1fce3857",
+      "wires": {
+        "P2.2": "a3c50a71d076640e",
+        "P1.1": "17d72b6562185492"
+      }
+    },
+    "U2": {
+      "primitiveId": "aff29f4240f55e3a",
+      "wires": {
+        "GND.1": "085f24276d7de11d",
+        "TRIG.2": "17da3904388ffe49",
+        "OUT.3": "879326bfbff4e780",
+        "RESET.4": "3929c28c50aedf45",
+        "CTRL.5": "6cbe33cde7661b73",
+        "THR.6": "b2d37121229da138",
+        "DIS.7": "801d281c292a59dd",
+        "VCC.8": "0a13a6686968c17a"
+      }
+    },
+    "R6": {
+      "primitiveId": "31af38b912865e63",
+      "wires": {
+        "P1.1": "a15327fb34fa1ce1",
+        "P2.2": "907dee2f20e3a5f5"
+      }
+    },
+    "R7": {
+      "primitiveId": "f050631fd5437f14",
+      "wires": {
+        "P1.1": "b4237b80188618f9",
+        "P2.2": "0cd2bbafd27b4309"
+      }
+    },
+    "C3": {
+      "primitiveId": "274d6402a0ed1447",
+      "wires": {
+        "P1.1": "0b8899229f9b0ae7",
+        "P2.2": "92c47bc0ca574239"
+      }
+    },
+    "C4": {
+      "primitiveId": "417ebdee77ab3d10",
+      "wires": {
+        "P1.1": "c3e4c8cff890c5a0",
+        "P2.2": "b778fed8baa26a04"
+      }
+    },
+    "C5": {
+      "primitiveId": "fdb1477dd694d86c",
+      "wires": {
+        "P1.1": "3ef0429b55ada02d",
+        "P2.2": "dffb0e214aff0466"
+      }
+    },
+    "R8": {
+      "primitiveId": "add635b8de3a6be1",
+      "wires": {
+        "P1.1": "dcd066fc39338468",
+        "P2.2": "0c55ca36502fb570"
+      }
+    },
+    "D3": {
+      "primitiveId": "dea8b0c217855a8f",
+      "wires": {
+        "A.2": "35a5d333a05fe0d6",
+        "K.1": "e818046233677aa1"
+      }
+    }
+  },
+  "irSha": "605ec0fc04f6ba2085302f87fc1c68059019bdbe9f6b8e7d33ea4375a5b4da6a"
+}

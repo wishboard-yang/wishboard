@@ -1,0 +1,1260 @@
+{
+  "identity": {
+    "projectId": "71ba6168da3f1ae6796d7dc951b4070e13c5c61267db2b9e610bec50d27ef904",
+    "schematicName": "Schematic1",
+    "pageName": "P1"
+  },
+  "wires": [
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          850,
+          450
+        ],
+        [
+          930,
+          450
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "VBUS",
+        "num": "A4B9"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          760,
+          490
+        ],
+        [
+          680,
+          490
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "VBUS",
+        "num": "B4A9"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          850,
+          460
+        ],
+        [
+          930,
+          460
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "GND",
+        "num": "A1B12"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          760,
+          500
+        ],
+        [
+          680,
+          500
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "GND",
+        "num": "B1A12"
+      }
+    },
+    {
+      "net": "N_CC1",
+      "line": [
+        [
+          760,
+          450
+        ],
+        [
+          680,
+          450
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "CC1",
+        "num": "A5"
+      }
+    },
+    {
+      "net": "N_CC2",
+      "line": [
+        [
+          850,
+          500
+        ],
+        [
+          930,
+          500
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "CC2",
+        "num": "B5"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          815,
+          430
+        ],
+        [
+          815,
+          510
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "EP",
+        "num": "11"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          795,
+          430
+        ],
+        [
+          795,
+          510
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "EP",
+        "num": "10"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          815,
+          520
+        ],
+        [
+          815,
+          440
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "EP",
+        "num": "9"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          795,
+          520
+        ],
+        [
+          795,
+          440
+        ]
+      ],
+      "meta": {
+        "ref": "J1",
+        "irPin": "EP",
+        "num": "8"
+      }
+    },
+    {
+      "net": "N_CC1",
+      "line": [
+        [
+          480,
+          330
+        ],
+        [
+          400,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R1",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          520,
+          330
+        ],
+        [
+          600,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R1",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_CC2",
+      "line": [
+        [
+          780,
+          330
+        ],
+        [
+          700,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R2",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          820,
+          330
+        ],
+        [
+          900,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R2",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1355,
+          485
+        ],
+        [
+          1275,
+          485
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "TEMP",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_PROG",
+      "line": [
+        [
+          1355,
+          475
+        ],
+        [
+          1275,
+          475
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "PROG",
+        "num": "2"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1355,
+          465
+        ],
+        [
+          1275,
+          465
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "GND",
+        "num": "3"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          1355,
+          495
+        ],
+        [
+          1275,
+          495
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "VCC",
+        "num": "4"
+      }
+    },
+    {
+      "net": "VBAT",
+      "line": [
+        [
+          1445,
+          465
+        ],
+        [
+          1525,
+          465
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "BAT",
+        "num": "5"
+      }
+    },
+    {
+      "net": "N_STDBY",
+      "line": [
+        [
+          1445,
+          475
+        ],
+        [
+          1525,
+          475
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "STDBY",
+        "num": "6"
+      }
+    },
+    {
+      "net": "N_CHRG",
+      "line": [
+        [
+          1445,
+          485
+        ],
+        [
+          1525,
+          485
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "CHRG",
+        "num": "7"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          1445,
+          495
+        ],
+        [
+          1525,
+          495
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "CE",
+        "num": "8"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1400,
+          515
+        ],
+        [
+          1400,
+          435
+        ]
+      ],
+      "meta": {
+        "ref": "U1",
+        "irPin": "EP",
+        "num": "9"
+      }
+    },
+    {
+      "net": "N_PROG",
+      "line": [
+        [
+          1080,
+          330
+        ],
+        [
+          1000,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R3",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1120,
+          330
+        ],
+        [
+          1200,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R3",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          1400,
+          160
+        ],
+        [
+          1400,
+          240
+        ]
+      ],
+      "meta": {
+        "ref": "C1",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1400,
+          200
+        ],
+        [
+          1400,
+          120
+        ]
+      ],
+      "meta": {
+        "ref": "C1",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "VBAT",
+      "line": [
+        [
+          1700,
+          160
+        ],
+        [
+          1700,
+          240
+        ]
+      ],
+      "meta": {
+        "ref": "C2",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1700,
+          200
+        ],
+        [
+          1700,
+          120
+        ]
+      ],
+      "meta": {
+        "ref": "C2",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          1380,
+          330
+        ],
+        [
+          1300,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R4",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_CHRG_A",
+      "line": [
+        [
+          1420,
+          330
+        ],
+        [
+          1500,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R4",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_CHRG_A",
+      "line": [
+        [
+          1420,
+          30
+        ],
+        [
+          1500,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "D1",
+        "irPin": "A",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_CHRG",
+      "line": [
+        [
+          1380,
+          30
+        ],
+        [
+          1300,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "D1",
+        "irPin": "K",
+        "num": "2"
+      }
+    },
+    {
+      "net": "VBUS",
+      "line": [
+        [
+          1680,
+          330
+        ],
+        [
+          1600,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R5",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_STDBY_A",
+      "line": [
+        [
+          1720,
+          330
+        ],
+        [
+          1800,
+          330
+        ]
+      ],
+      "meta": {
+        "ref": "R5",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_STDBY_A",
+      "line": [
+        [
+          1720,
+          30
+        ],
+        [
+          1800,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "D2",
+        "irPin": "A",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_STDBY",
+      "line": [
+        [
+          1680,
+          30
+        ],
+        [
+          1600,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "D2",
+        "irPin": "K",
+        "num": "1"
+      }
+    },
+    {
+      "net": "VBAT",
+      "line": [
+        [
+          480,
+          485
+        ],
+        [
+          400,
+          485
+        ]
+      ],
+      "meta": {
+        "ref": "BT1",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          480,
+          475
+        ],
+        [
+          400,
+          475
+        ]
+      ],
+      "meta": {
+        "ref": "BT1",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "VBAT",
+      "line": [
+        [
+          1100,
+          460
+        ],
+        [
+          1100,
+          540
+        ]
+      ],
+      "meta": {
+        "ref": "SW1",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "V_SW",
+      "line": [
+        [
+          1090,
+          460
+        ],
+        [
+          1090,
+          540
+        ]
+      ],
+      "meta": {
+        "ref": "SW1",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1650,
+          495
+        ],
+        [
+          1570,
+          495
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "GND",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_TIM",
+      "line": [
+        [
+          1650,
+          485
+        ],
+        [
+          1570,
+          485
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "TRIG",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_OUT",
+      "line": [
+        [
+          1650,
+          475
+        ],
+        [
+          1570,
+          475
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "OUT",
+        "num": "3"
+      }
+    },
+    {
+      "net": "V_SW",
+      "line": [
+        [
+          1650,
+          465
+        ],
+        [
+          1570,
+          465
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "RESET",
+        "num": "4"
+      }
+    },
+    {
+      "net": "N_CTRL",
+      "line": [
+        [
+          1750,
+          465
+        ],
+        [
+          1830,
+          465
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "CTRL",
+        "num": "5"
+      }
+    },
+    {
+      "net": "N_TIM",
+      "line": [
+        [
+          1750,
+          475
+        ],
+        [
+          1830,
+          475
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "THR",
+        "num": "6"
+      }
+    },
+    {
+      "net": "N_DIS",
+      "line": [
+        [
+          1750,
+          485
+        ],
+        [
+          1830,
+          485
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "DIS",
+        "num": "7"
+      }
+    },
+    {
+      "net": "V_SW",
+      "line": [
+        [
+          1750,
+          495
+        ],
+        [
+          1830,
+          495
+        ]
+      ],
+      "meta": {
+        "ref": "U2",
+        "irPin": "VCC",
+        "num": "8"
+      }
+    },
+    {
+      "net": "V_SW",
+      "line": [
+        [
+          480,
+          180
+        ],
+        [
+          400,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R6",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_DIS",
+      "line": [
+        [
+          520,
+          180
+        ],
+        [
+          600,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R6",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_DIS",
+      "line": [
+        [
+          780,
+          180
+        ],
+        [
+          700,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R7",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_TIM",
+      "line": [
+        [
+          820,
+          180
+        ],
+        [
+          900,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R7",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_TIM",
+      "line": [
+        [
+          500,
+          10
+        ],
+        [
+          500,
+          90
+        ]
+      ],
+      "meta": {
+        "ref": "C3",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          500,
+          50
+        ],
+        [
+          500,
+          -30
+        ]
+      ],
+      "meta": {
+        "ref": "C3",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_CTRL",
+      "line": [
+        [
+          780,
+          30
+        ],
+        [
+          700,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "C4",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          820,
+          30
+        ],
+        [
+          900,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "C4",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "V_SW",
+      "line": [
+        [
+          1085,
+          30
+        ],
+        [
+          1005,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "C5",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          1115,
+          30
+        ],
+        [
+          1195,
+          30
+        ]
+      ],
+      "meta": {
+        "ref": "C5",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_OUT",
+      "line": [
+        [
+          1080,
+          180
+        ],
+        [
+          1000,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R8",
+        "irPin": "P1",
+        "num": "1"
+      }
+    },
+    {
+      "net": "N_LED1_A",
+      "line": [
+        [
+          1120,
+          180
+        ],
+        [
+          1200,
+          180
+        ]
+      ],
+      "meta": {
+        "ref": "R8",
+        "irPin": "P2",
+        "num": "2"
+      }
+    },
+    {
+      "net": "N_LED1_A",
+      "line": [
+        [
+          520,
+          -125
+        ],
+        [
+          600,
+          -125
+        ]
+      ],
+      "meta": {
+        "ref": "D3",
+        "irPin": "A",
+        "num": "2"
+      }
+    },
+    {
+      "net": "GND",
+      "line": [
+        [
+          480,
+          -125
+        ],
+        [
+          400,
+          -125
+        ]
+      ],
+      "meta": {
+        "ref": "D3",
+        "irPin": "K",
+        "num": "1"
+      }
+    }
+  ],
+  "flags": [],
+  "noconnects": [
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e23"
+    },
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e27"
+    },
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e31"
+    },
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e47"
+    },
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e51"
+    },
+    {
+      "primitiveId": "4d216d120d4ef1be",
+      "pinId": "4d216d120d4ef1be-e55"
+    },
+    {
+      "primitiveId": "f967529d1fce3857",
+      "pinId": "f967529d1fce3857-e19"
+    }
+  ],
+  "placed": {
+    "J1": {
+      "primitiveId": "4d216d120d4ef1be",
+      "pins": 16
+    },
+    "R1": {
+      "primitiveId": "154113bf8488a40d",
+      "pins": 2
+    },
+    "R2": {
+      "primitiveId": "67638c515303601f",
+      "pins": 2
+    },
+    "U1": {
+      "primitiveId": "62a412889433187c",
+      "pins": 9
+    },
+    "R3": {
+      "primitiveId": "c5e6979ab7f145d0",
+      "pins": 2
+    },
+    "C1": {
+      "primitiveId": "7140bc155c81199a",
+      "pins": 2
+    },
+    "C2": {
+      "primitiveId": "84f96456224774ac",
+      "pins": 2
+    },
+    "R4": {
+      "primitiveId": "0bde6f888ca6c7d6",
+      "pins": 2
+    },
+    "D1": {
+      "primitiveId": "a692587165866a15",
+      "pins": 2
+    },
+    "R5": {
+      "primitiveId": "c9526c3b0b820019",
+      "pins": 2
+    },
+    "D2": {
+      "primitiveId": "88091829c5efa382",
+      "pins": 2
+    },
+    "BT1": {
+      "primitiveId": "65a36ad4668a87eb",
+      "pins": 2
+    },
+    "SW1": {
+      "primitiveId": "f967529d1fce3857",
+      "pins": 3
+    },
+    "U2": {
+      "primitiveId": "aff29f4240f55e3a",
+      "pins": 8
+    },
+    "R6": {
+      "primitiveId": "31af38b912865e63",
+      "pins": 2
+    },
+    "R7": {
+      "primitiveId": "f050631fd5437f14",
+      "pins": 2
+    },
+    "C3": {
+      "primitiveId": "274d6402a0ed1447",
+      "pins": 2
+    },
+    "C4": {
+      "primitiveId": "417ebdee77ab3d10",
+      "pins": 2
+    },
+    "C5": {
+      "primitiveId": "fdb1477dd694d86c",
+      "pins": 2
+    },
+    "R8": {
+      "primitiveId": "add635b8de3a6be1",
+      "pins": 2
+    },
+    "D3": {
+      "primitiveId": "dea8b0c217855a8f",
+      "pins": 2
+    }
+  }
+}

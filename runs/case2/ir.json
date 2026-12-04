@@ -1,0 +1,1517 @@
+{
+  "schema": "wishboard.ir/1",
+  "slug": "555_breathing_led_charger_led3",
+  "title": "Type-C 充电 + 锂电供电，555 breathing 灯板，3 路 blue，带复位按键",
+  "rev": "A",
+  "nets": {
+    "GND": {
+      "kind": "ground",
+      "label": "GND"
+    },
+    "N_CC1": {
+      "kind": "signal",
+      "label": "N_CC1"
+    },
+    "N_CC2": {
+      "kind": "signal",
+      "label": "N_CC2"
+    },
+    "N_CHRG": {
+      "kind": "signal",
+      "label": "N_CHRG"
+    },
+    "N_CHRG_A": {
+      "kind": "signal",
+      "label": "N_CHRG_A"
+    },
+    "N_CTRL": {
+      "kind": "signal",
+      "label": "N_CTRL"
+    },
+    "N_DIS": {
+      "kind": "signal",
+      "label": "N_DIS"
+    },
+    "N_LED1_A": {
+      "kind": "signal",
+      "label": "N_LED1_A"
+    },
+    "N_LED2_A": {
+      "kind": "signal",
+      "label": "N_LED2_A"
+    },
+    "N_LED3_A": {
+      "kind": "signal",
+      "label": "N_LED3_A"
+    },
+    "N_OUT": {
+      "kind": "signal",
+      "label": "N_OUT"
+    },
+    "N_PROG": {
+      "kind": "signal",
+      "label": "N_PROG"
+    },
+    "N_RESET": {
+      "kind": "signal",
+      "label": "N_RESET"
+    },
+    "N_STDBY": {
+      "kind": "signal",
+      "label": "N_STDBY"
+    },
+    "N_STDBY_A": {
+      "kind": "signal",
+      "label": "N_STDBY_A"
+    },
+    "N_TIM": {
+      "kind": "signal",
+      "label": "N_TIM"
+    },
+    "VBAT": {
+      "kind": "power",
+      "label": "VBAT"
+    },
+    "VBUS": {
+      "kind": "power",
+      "label": "VBUS"
+    },
+    "V_SW": {
+      "kind": "power",
+      "label": "V_SW"
+    }
+  },
+  "components": [
+    {
+      "ref": "J1",
+      "role": "connector",
+      "part": "USB-C-16P",
+      "value": "USB Type-C 16P",
+      "package": "USB-C-SMD_TYPE-C-16PIN",
+      "lcsc": "C9900012665",
+      "locked": true,
+      "pins": {
+        "CC1": "N_CC1",
+        "CC2": "N_CC2",
+        "EP": "GND",
+        "GND": "GND",
+        "VBUS": "VBUS"
+      },
+      "attrs": {
+        "mpn": "USB3.1TYPE-C16P",
+        "pinGeometry": {
+          "CC1": [
+            {
+              "num": "A5",
+              "x": 760,
+              "y": 450,
+              "side": "left"
+            }
+          ],
+          "CC2": [
+            {
+              "num": "B5",
+              "x": 850,
+              "y": 500,
+              "side": "right"
+            }
+          ],
+          "EP": [
+            {
+              "num": "11",
+              "x": 815,
+              "y": 430,
+              "side": "bottom"
+            },
+            {
+              "num": "10",
+              "x": 795,
+              "y": 430,
+              "side": "bottom"
+            },
+            {
+              "num": "9",
+              "x": 815,
+              "y": 520,
+              "side": "top"
+            },
+            {
+              "num": "8",
+              "x": 795,
+              "y": 520,
+              "side": "top"
+            }
+          ],
+          "GND": [
+            {
+              "num": "A1B12",
+              "x": 850,
+              "y": 460,
+              "side": "right"
+            },
+            {
+              "num": "B1A12",
+              "x": 760,
+              "y": 500,
+              "side": "left"
+            }
+          ],
+          "VBUS": [
+            {
+              "num": "A4B9",
+              "x": 850,
+              "y": 450,
+              "side": "right"
+            },
+            {
+              "num": "B4A9",
+              "x": 760,
+              "y": 490,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "CC1": [
+            "A5"
+          ],
+          "CC2": [
+            "B5"
+          ],
+          "EP": [
+            "11",
+            "10",
+            "9",
+            "8"
+          ],
+          "GND": [
+            "A1B12",
+            "B1A12"
+          ],
+          "VBUS": [
+            "A4B9",
+            "B4A9"
+          ]
+        },
+        "price_cny": 0.62
+      }
+    },
+    {
+      "ref": "R1",
+      "role": "resistor",
+      "part": "R-5K1",
+      "value": "5.1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_CC1",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "0603WAF5101T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 480,
+              "y": 330,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 520,
+              "y": 330,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "R2",
+      "role": "resistor",
+      "part": "R-5K1",
+      "value": "5.1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_CC2",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "0603WAF5101T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 780,
+              "y": 330,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 820,
+              "y": 330,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "U1",
+      "role": "charger",
+      "part": "TP4056",
+      "value": "TP4056",
+      "package": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+      "lcsc": "C9900002169",
+      "locked": true,
+      "pins": {
+        "BAT": "VBAT",
+        "CE": "VBUS",
+        "CHRG": "N_CHRG",
+        "EP": "GND",
+        "GND": "GND",
+        "PROG": "N_PROG",
+        "STDBY": "N_STDBY",
+        "TEMP": "GND",
+        "VCC": "VBUS"
+      },
+      "attrs": {
+        "mpn": "TP4056",
+        "pinGeometry": {
+          "BAT": [
+            {
+              "num": "5",
+              "x": 1450,
+              "y": 460,
+              "side": "right"
+            }
+          ],
+          "CE": [
+            {
+              "num": "8",
+              "x": 1450,
+              "y": 490,
+              "side": "right"
+            }
+          ],
+          "CHRG": [
+            {
+              "num": "7",
+              "x": 1450,
+              "y": 480,
+              "side": "right"
+            }
+          ],
+          "EP": [
+            {
+              "num": "9",
+              "x": 1450,
+              "y": 500,
+              "side": "right"
+            }
+          ],
+          "GND": [
+            {
+              "num": "3",
+              "x": 1350,
+              "y": 470,
+              "side": "left"
+            }
+          ],
+          "PROG": [
+            {
+              "num": "2",
+              "x": 1350,
+              "y": 480,
+              "side": "left"
+            }
+          ],
+          "STDBY": [
+            {
+              "num": "6",
+              "x": 1450,
+              "y": 470,
+              "side": "right"
+            }
+          ],
+          "TEMP": [
+            {
+              "num": "1",
+              "x": 1350,
+              "y": 490,
+              "side": "left"
+            }
+          ],
+          "VCC": [
+            {
+              "num": "4",
+              "x": 1350,
+              "y": 460,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "BAT": [
+            "5"
+          ],
+          "CE": [
+            "8"
+          ],
+          "CHRG": [
+            "7"
+          ],
+          "EP": [
+            "9"
+          ],
+          "GND": [
+            "3"
+          ],
+          "PROG": [
+            "2"
+          ],
+          "STDBY": [
+            "6"
+          ],
+          "TEMP": [
+            "1"
+          ],
+          "VCC": [
+            "4"
+          ]
+        },
+        "price_cny": 0.72
+      }
+    },
+    {
+      "ref": "R3",
+      "role": "resistor",
+      "part": "R-1K2",
+      "value": "1.2kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_PROG",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "0603WAF1201T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1080,
+              "y": 330,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1120,
+              "y": 330,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "C1",
+      "role": "capacitor",
+      "part": "C-10U",
+      "value": "10µF/16V",
+      "package": "C0805",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "VBUS",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "CL21A106KAYNNNE",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1400,
+              "y": 160,
+              "side": "bottom"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1400,
+              "y": 200,
+              "side": "top"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.06
+      }
+    },
+    {
+      "ref": "C2",
+      "role": "capacitor",
+      "part": "C-10U",
+      "value": "10µF/16V",
+      "package": "C0805",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "VBAT",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "CL21A106KAYNNNE",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1700,
+              "y": 160,
+              "side": "bottom"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1700,
+              "y": 200,
+              "side": "top"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.06
+      }
+    },
+    {
+      "ref": "R4",
+      "role": "resistor",
+      "part": "R-1K",
+      "value": "1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "VBUS",
+        "P2": "N_CHRG_A"
+      },
+      "attrs": {
+        "mpn": "0603WAF1001T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1380,
+              "y": 330,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1420,
+              "y": 330,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "D1",
+      "role": "led",
+      "part": "LED-RED",
+      "value": "红色 LED",
+      "package": "LED-SMD_L1.6-W0.8-R-RD",
+      "lcsc": "C2286",
+      "locked": false,
+      "pins": {
+        "A": "N_CHRG_A",
+        "K": "N_CHRG"
+      },
+      "attrs": {
+        "mpn": "KT-0603R",
+        "pinGeometry": {
+          "A": [
+            {
+              "num": "1",
+              "x": 1420,
+              "y": 30,
+              "side": "right"
+            }
+          ],
+          "K": [
+            {
+              "num": "2",
+              "x": 1380,
+              "y": 30,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "A": [
+            "1"
+          ],
+          "K": [
+            "2"
+          ]
+        },
+        "price_cny": 0.02
+      }
+    },
+    {
+      "ref": "R5",
+      "role": "resistor",
+      "part": "R-1K",
+      "value": "1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "VBUS",
+        "P2": "N_STDBY_A"
+      },
+      "attrs": {
+        "mpn": "0603WAF1001T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1680,
+              "y": 330,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1720,
+              "y": 330,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "D2",
+      "role": "led",
+      "part": "LED-GRN",
+      "value": "绿色 LED",
+      "package": "LED0603-RD",
+      "lcsc": "C12624",
+      "locked": false,
+      "pins": {
+        "A": "N_STDBY_A",
+        "K": "N_STDBY"
+      },
+      "attrs": {
+        "mpn": "KT-0603G",
+        "pinGeometry": {
+          "A": [
+            {
+              "num": "2",
+              "x": 1720,
+              "y": 30,
+              "side": "right"
+            }
+          ],
+          "K": [
+            {
+              "num": "1",
+              "x": 1680,
+              "y": 30,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "A": [
+            "2"
+          ],
+          "K": [
+            "1"
+          ]
+        },
+        "price_cny": 0.02
+      }
+    },
+    {
+      "ref": "BT1",
+      "role": "connector",
+      "part": "CONN-PH2",
+      "value": "PH2.0-2P",
+      "package": "CONN-TH_2P-P2.00_BOSSIE_BX-PH2.0-2PZZ",
+      "lcsc": "C9900095162",
+      "locked": true,
+      "pins": {
+        "P1": "VBAT",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "PH2.0-2P",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 480,
+              "y": 485,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 480,
+              "y": 475,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.18
+      }
+    },
+    {
+      "ref": "SW1",
+      "role": "switch",
+      "part": "SW-SPDT",
+      "value": "SS12D00G2 拨动开关",
+      "package": "SW-TH_SS12D00G2",
+      "lcsc": "C50377146",
+      "locked": false,
+      "pins": {
+        "P1": "V_SW",
+        "P2": "VBAT"
+      },
+      "attrs": {
+        "mpn": "SS12D00G2",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1090,
+              "y": 460,
+              "side": "bottom"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1100,
+              "y": 460,
+              "side": "bottom"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.16
+      }
+    },
+    {
+      "ref": "U2",
+      "role": "timer",
+      "part": "NE555P",
+      "value": "NE555",
+      "package": "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL-1",
+      "lcsc": "C2859604",
+      "locked": false,
+      "pins": {
+        "CTRL": "N_CTRL",
+        "DIS": "N_DIS",
+        "GND": "GND",
+        "OUT": "N_OUT",
+        "RESET": "N_RESET",
+        "THR": "N_TIM",
+        "TRIG": "N_TIM",
+        "VCC": "V_SW"
+      },
+      "attrs": {
+        "mpn": "NE555PE4",
+        "pinGeometry": {
+          "CTRL": [
+            {
+              "num": "5",
+              "x": 1750,
+              "y": 465,
+              "side": "right"
+            }
+          ],
+          "DIS": [
+            {
+              "num": "7",
+              "x": 1750,
+              "y": 485,
+              "side": "right"
+            }
+          ],
+          "GND": [
+            {
+              "num": "1",
+              "x": 1650,
+              "y": 495,
+              "side": "left"
+            }
+          ],
+          "OUT": [
+            {
+              "num": "3",
+              "x": 1650,
+              "y": 475,
+              "side": "left"
+            }
+          ],
+          "RESET": [
+            {
+              "num": "4",
+              "x": 1650,
+              "y": 465,
+              "side": "left"
+            }
+          ],
+          "THR": [
+            {
+              "num": "6",
+              "x": 1750,
+              "y": 475,
+              "side": "right"
+            }
+          ],
+          "TRIG": [
+            {
+              "num": "2",
+              "x": 1650,
+              "y": 485,
+              "side": "left"
+            }
+          ],
+          "VCC": [
+            {
+              "num": "8",
+              "x": 1750,
+              "y": 495,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "CTRL": [
+            "5"
+          ],
+          "DIS": [
+            "7"
+          ],
+          "GND": [
+            "1"
+          ],
+          "OUT": [
+            "3"
+          ],
+          "RESET": [
+            "4"
+          ],
+          "THR": [
+            "6"
+          ],
+          "TRIG": [
+            "2"
+          ],
+          "VCC": [
+            "8"
+          ]
+        },
+        "price_cny": 0.62
+      }
+    },
+    {
+      "ref": "R6",
+      "role": "resistor",
+      "part": "R-10K",
+      "value": "10kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "V_SW",
+        "P2": "N_DIS"
+      },
+      "attrs": {
+        "mpn": "0603WAF1002T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 480,
+              "y": 180,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 520,
+              "y": 180,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "R7",
+      "role": "resistor",
+      "part": "R-100K",
+      "value": "100kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_DIS",
+        "P2": "N_TIM"
+      },
+      "attrs": {
+        "mpn": "0603WAF1003T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 780,
+              "y": 180,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 820,
+              "y": 180,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "C3",
+      "role": "capacitor",
+      "part": "C-10U",
+      "value": "10µF/16V",
+      "package": "C0805",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_TIM",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "CL21A106KAYNNNE",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 500,
+              "y": 10,
+              "side": "bottom"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 500,
+              "y": 50,
+              "side": "top"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.06
+      }
+    },
+    {
+      "ref": "C4",
+      "role": "capacitor",
+      "part": "C-10N",
+      "value": "10nF",
+      "package": "C0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_CTRL",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "0603B103K500NT",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 780,
+              "y": 30,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 820,
+              "y": 30,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.008
+      }
+    },
+    {
+      "ref": "C5",
+      "role": "capacitor",
+      "part": "C-100N",
+      "value": "100nF",
+      "package": "C0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "V_SW",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "0603B104K500NT",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1085,
+              "y": 30,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1115,
+              "y": 30,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.008
+      }
+    },
+    {
+      "ref": "R8",
+      "role": "resistor",
+      "part": "R-1K",
+      "value": "1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_OUT",
+        "P2": "N_LED1_A"
+      },
+      "attrs": {
+        "mpn": "0603WAF1001T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 1080,
+              "y": 180,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 1120,
+              "y": 180,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "D3",
+      "role": "led",
+      "part": "LED-BLUE",
+      "value": "蓝色 LED",
+      "package": "LED0603-RD",
+      "lcsc": "C2288",
+      "locked": false,
+      "pins": {
+        "A": "N_LED1_A",
+        "K": "GND"
+      },
+      "attrs": {
+        "mpn": "KT-0603B",
+        "pinGeometry": {
+          "A": [
+            {
+              "num": "2",
+              "x": 520,
+              "y": -125,
+              "side": "right"
+            }
+          ],
+          "K": [
+            {
+              "num": "1",
+              "x": 480,
+              "y": -125,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "A": [
+            "2"
+          ],
+          "K": [
+            "1"
+          ]
+        },
+        "price_cny": 0.02
+      }
+    },
+    {
+      "ref": "R9",
+      "role": "resistor",
+      "part": "R-1K",
+      "value": "1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_OUT",
+        "P2": "N_LED2_A"
+      },
+      "attrs": {
+        "mpn": "0603WAF1001T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": -120,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": -120,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "D4",
+      "role": "led",
+      "part": "LED-BLUE",
+      "value": "蓝色 LED",
+      "package": "LED0603-RD",
+      "lcsc": "C2288",
+      "locked": false,
+      "pins": {
+        "A": "N_LED2_A",
+        "K": "GND"
+      },
+      "attrs": {
+        "mpn": "KT-0603B",
+        "pinGeometry": {
+          "A": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": 475,
+              "side": "right"
+            }
+          ],
+          "K": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": 475,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "A": [
+            "2"
+          ],
+          "K": [
+            "1"
+          ]
+        },
+        "price_cny": 0.02
+      }
+    },
+    {
+      "ref": "R10",
+      "role": "resistor",
+      "part": "R-1K",
+      "value": "1kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "N_OUT",
+        "P2": "N_LED3_A"
+      },
+      "attrs": {
+        "mpn": "0603WAF1001T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": 180,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": 180,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "D5",
+      "role": "led",
+      "part": "LED-BLUE",
+      "value": "蓝色 LED",
+      "package": "LED0603-RD",
+      "lcsc": "C2288",
+      "locked": false,
+      "pins": {
+        "A": "N_LED3_A",
+        "K": "GND"
+      },
+      "attrs": {
+        "mpn": "KT-0603B",
+        "pinGeometry": {
+          "A": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": 325,
+              "side": "right"
+            }
+          ],
+          "K": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": 325,
+              "side": "left"
+            }
+          ]
+        },
+        "pinMap": {
+          "A": [
+            "2"
+          ],
+          "K": [
+            "1"
+          ]
+        },
+        "price_cny": 0.02
+      }
+    },
+    {
+      "ref": "R11",
+      "role": "resistor",
+      "part": "R-10K",
+      "value": "10kΩ",
+      "package": "R0603",
+      "lcsc": "",
+      "locked": false,
+      "pins": {
+        "P1": "V_SW",
+        "P2": "N_RESET"
+      },
+      "attrs": {
+        "mpn": "0603WAF1002T5E",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": 30,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": 30,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.004
+      }
+    },
+    {
+      "ref": "SW2",
+      "role": "switch",
+      "part": "SW-TACT",
+      "value": "TS-1187A 轻触按键",
+      "package": "SW-SMD_TS-1187A-B-E-B",
+      "lcsc": "C2885180",
+      "locked": false,
+      "pins": {
+        "P1": "N_RESET",
+        "P2": "GND"
+      },
+      "attrs": {
+        "mpn": "TS-1187A-B-E-B",
+        "pinGeometry": {
+          "P1": [
+            {
+              "num": "1",
+              "x": 2280,
+              "y": -250,
+              "side": "left"
+            }
+          ],
+          "P2": [
+            {
+              "num": "2",
+              "x": 2320,
+              "y": -250,
+              "side": "right"
+            }
+          ]
+        },
+        "pinMap": {
+          "P1": [
+            "1"
+          ],
+          "P2": [
+            "2"
+          ]
+        },
+        "price_cny": 0.09
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c_cost",
+      "kind": "bom_cost_max_cny",
+      "value": 15.0,
+      "note": "BOM 总价上限（含税前）"
+    },
+    {
+      "id": "c_rail",
+      "kind": "input_voltage_v",
+      "value": 5.0,
+      "note": "输入电源电压"
+    },
+    {
+      "id": "c_freq",
+      "kind": "breathing_freq_hz",
+      "value": 0.7,
+      "note": "呼吸频率目标（实测 0.686Hz，误差 2.04%）"
+    }
+  ],
+  "locks": [
+    "BT1",
+    "J1",
+    "U1",
+    "c_cost",
+    "c_rail"
+  ],
+  "provenance": {
+    "wish": "做一块锂电池供电的 555 呼吸灯板，要能 Type-C 充电。再加一个按键，LED 改成 3 颗。",
+    "spec_sha": "9120bdd4ad8168903536558cc94a5c8c8afbcac3cf6ccab9f86b66ad8b3418a1",
+    "created_at": "2026-12-04T22:06:19+0800",
+    "agent": "wishboard/0.1",
+    "parsed_by": "rules",
+    "timing": {
+      "ra": "10kΩ",
+      "rb": "100kΩ",
+      "c": "10µF/16V",
+      "f_actual_hz": 0.6857,
+      "f_target_hz": 0.7,
+      "error_pct": 2.041
+    },
+    "ir_sha": "67ae4dfe0ff95e9969e7fdcd3aed0f2d6d9df93411b6f54ca6bc28eda1c3357d"
+  }
+}

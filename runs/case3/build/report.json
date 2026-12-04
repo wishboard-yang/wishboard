@@ -1,0 +1,115 @@
+{
+  "ok": true,
+  "passed": 5,
+  "total": 5,
+  "checks": [
+    {
+      "name": "器件一致",
+      "ok": true,
+      "detail": "缺少 []，多出 []",
+      "data": {
+        "expected": [
+          "BT1",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "D1",
+          "D2",
+          "D3",
+          "J1",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "SW1",
+          "U1",
+          "U2"
+        ],
+        "actual": [
+          "BT1",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "D1",
+          "D2",
+          "D3",
+          "J1",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "SW1",
+          "U1",
+          "U2"
+        ]
+      }
+    },
+    {
+      "name": "逐引脚网络一致",
+      "ok": true,
+      "detail": "不一致 0 处，缺引脚记录 0 个",
+      "data": {
+        "mismatches": [],
+        "missing": []
+      }
+    },
+    {
+      "name": "电源/地网络齐全",
+      "ok": true,
+      "detail": "缺失 []",
+      "data": {
+        "expected": [
+          "GND",
+          "VBAT",
+          "VBUS",
+          "V_SW"
+        ],
+        "actual": [
+          "GND",
+          "N_CC1",
+          "N_CC2",
+          "N_CHRG",
+          "N_CHRG_A",
+          "N_CTRL",
+          "N_DIS",
+          "N_LED1_A",
+          "N_OUT",
+          "N_PROG",
+          "N_STDBY",
+          "N_STDBY_A",
+          "N_TIM",
+          "VBAT",
+          "VBUS",
+          "V_SW"
+        ]
+      }
+    },
+    {
+      "name": "网络引脚数一致",
+      "ok": true,
+      "detail": "不一致 0 个网络",
+      "data": {}
+    },
+    {
+      "name": "BOM 成本达标",
+      "ok": true,
+      "detail": "实测 2.608 / 上限 15.0",
+      "data": {
+        "cost": 2.608,
+        "limit": 15.0
+      }
+    }
+  ]
+}
