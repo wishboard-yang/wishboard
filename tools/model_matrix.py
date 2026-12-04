@@ -1,4 +1,4 @@
-"""同任务多模型兼容性矩阵：同一句需求 + 同一套校验，跑一遍所有配置了 Key 的厂商。
+﻿"""同任务多模型兼容性矩阵：同一句需求 + 同一套校验，跑一遍所有配置了 Key 的厂商。
 
 用法：
   set WISHBOARD_MODEL_KEY=sk-xxx          # 各厂商通用（同一 Key 只对一家有效时逐家设置）
@@ -39,10 +39,19 @@ def judge(spec: Spec) -> tuple[bool, list[str]]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="docs/多模型验证记录.md")
+    ap.add_argument("--only", nargs="*", default=None, help="只测这些厂商（按 providers.json 的键名）")
     args = ap.parse_args()
 
     rows = []
-    for name, preset in providers().items():
+    selected = providers()
+    if args.only:
+        toks = [t.lower() for t in args.only]
+        selected = {
+            k: v for k, v in selected.items()
+            if any(t in (k + " " + str(v.get("vendor", ""))).lower() for t in toks)
+        }
+
+    for name, preset in selected.items():
         vendor = preset.get("vendor", name)
         try:
             parsed = call_model(name, TASK)
@@ -53,7 +62,14 @@ def main() -> int:
             rows.append({"vendor": vendor, "model": preset.get("model"), "status": "通过" if ok else "未通过",
                          "detail": "；".join(problems) if problems else "字段全部命中"})
         except ModelError as exc:
-            rows.append({"vendor": vendor, "model": preset.get("model"), "status": "未实测", "detail": str(exc)[:80]})
+            msg = str(exc)
+            if "402" in msg or "Insufficient Balance" in msg:
+                status, detail = "已连通/余额不足", "401/402 鉴权通过，账户无余额（HTTP 402），充值后复测即可"
+            elif "401" in msg:
+                status, detail = "凭据无效", msg[:80]
+            else:
+                status, detail = "未实测", msg[:80]
+            rows.append({"vendor": vendor, "model": preset.get("model"), "status": status, "detail": detail})
         except Exception as exc:  # noqa: BLE001
             rows.append({"vendor": vendor, "model": preset.get("model"), "status": "异常", "detail": str(exc)[:80]})
 
